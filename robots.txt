@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /edit.html
+Disallow: /create.html
+Sitemap: https://webvexa.netlify.app/sitemap.xml
